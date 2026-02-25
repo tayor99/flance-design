@@ -1,0 +1,234 @@
+@import "tailwindcss";
+
+@theme {
+  /* =========================================================
+     CORE COLORS
+     ========================================================= */
+
+  /* Black Scale (Brand: 800) */
+  --color-brg-black-20: #fafafb;
+  --color-brg-black-50: #bbc2d6;
+  --color-brg-black-100: #e7e8e9;
+  --color-brg-black-200: #cfd0d2;
+  --color-brg-black-300: #9ea2a6;
+  --color-brg-black-400: #868a8f;
+  --color-brg-black-500: #6e7379;
+  --color-brg-black-600: #3d454d;
+  --color-brg-black-700: #252d36;
+  --color-brg-black-800: #0d1620; /* Brand */
+  --color-brg-black: var(--color-brg-black-800);
+
+  /* Orange Scale (Core: 600) */
+  --color-brg-orange-20: #fffcfb;
+  --color-brg-orange-25: #fff8f5;
+  --color-brg-orange-50: #fff0eb;
+  --color-brg-orange-100: #fce5e2;
+  --color-brg-orange-200: #ffcabb;
+  --color-brg-orange-300: #ffc4ae;
+  --color-brg-orange-400: #ffa88a;
+  --color-brg-orange-500: #ff865b;
+  --color-brg-orange-600: #ff6b35; /* Core */
+  --color-brg-orange-700: #fe5007;
+  --color-brg-orange-800: #f34a02;
+  --color-brg-orange-900: #e64300;
+  --color-brg-orange: var(--color-brg-orange-600);
+
+  /* Pink Scale (Core: 600) */
+  --color-brg-pink-20: #fefafc;
+  --color-brg-pink-25: #fdf3f8;
+  --color-brg-pink-50: #fce5ee;
+  --color-brg-pink-100: #f9bcd5;
+  --color-brg-pink-200: #f791b9;
+  --color-brg-pink-300: #f5649c;
+  --color-brg-pink-400: #f34185;
+  --color-brg-pink-500: #f21a6f;
+  --color-brg-pink-600: #e0186b; /* Core */
+  --color-brg-pink-700: #c91666;
+  --color-brg-pink-800: #b11b61;
+  --color-brg-pink-900: #8e0d59;
+  --color-brg-pink: var(--color-brg-pink-600);
+
+  /* Purple Scale (Core: 700) */
+  --color-brg-purple-20: #fcfafd;
+  --color-brg-purple-25: #f7f4fa;
+  --color-brg-purple-50: #efe7f6;
+  --color-brg-purple-100: #d6c3ea;
+  --color-brg-purple-200: #bb9bdc;
+  --color-brg-purple-300: #a071ce;
+  --color-brg-purple-400: #8c51c3;
+  --color-brg-purple-500: #6f2ab2;
+  --color-brg-purple-600: #6321a9;
+  --color-brg-purple-700: #581aa2; /* Core */
+  --color-brg-purple-800: #450895;
+  --color-brg-purple-900: #2c0263;
+  --color-brg-purple: var(--color-brg-purple-700);
+
+  /* Yellow Scale (Base: 600) */
+  --color-brg-yellow-20: #fffef7;
+  --color-brg-yellow-50: #fffdf0;
+  --color-brg-yellow-100: #fffde8;
+  --color-brg-yellow-200: #fffbe0;
+  --color-brg-yellow-300: #fff8c2;
+  --color-brg-yellow-400: #fff4a3;
+  --color-brg-yellow-500: #fef07f;
+  --color-brg-yellow-600: #ffed66; /* Base */
+  --color-brg-yellow-800: #eedf27;
+  --color-brg-yellow-900: #6e5401;
+  --color-brg-yellow: var(--color-brg-yellow-600);
+
+  /* Red Scale (Base: 800) */
+  --color-brg-red-20: #fffafa;
+  --color-brg-red-50: #fef2f2;
+  --color-brg-red-100: #fde5e5;
+  --color-brg-red-200: #fccccc;
+  --color-brg-red-400: #fc9391;
+  --color-brg-red-500: #fc9391;
+  --color-brg-red-600: #f56666;
+  --color-brg-red-700: #f13333;
+  --color-brg-red-800: #ee0000; /* Base */
+  --color-brg-red-900: #d70000;
+  --color-brg-red: var(--color-brg-red-800);
+
+  /* Blue Scale (Base: 700) */
+  --color-brg-blue-20: #fafcff;
+  --color-brg-blue-25: #f3f8fe;
+  --color-brg-blue-50: #e6f0fe;
+  --color-brg-blue-100: #cee1fd;
+  --color-brg-blue-300: #9cc3fb;
+  --color-brg-blue-400: #008cff;
+  --color-brg-blue-500: #007eff;
+  --color-brg-blue-700: #086af4; /* Base */
+  --color-brg-blue-800: #1958e1;
+  --color-brg-blue-900: #2534c2;
+  --color-brg-blue: var(--color-brg-blue-700);
+
+  /* Green Scale (Base: 600) */
+  --color-brg-green-20: #fbfdfc;
+  --color-brg-green-25: #f5faf6;
+  --color-brg-green-50: #ecf5ee;
+  --color-brg-green-100: #d9ebdd;
+  --color-brg-green-600: #409d54; /* Base */
+  --color-brg-green: var(--color-brg-green-600);
+
+  /* Generic */
+  --color-brg-white: #ffffff;
+
+  /* =========================================================
+     SEMANTIC COLORS
+     ========================================================= */
+
+  /* Text */
+  --color-text-primary: var(--color-brg-black-800);
+  --color-text-secondary: var(--color-brg-black-600);
+  --color-text-disabled: var(--color-brg-black-300);
+  --color-text-placeholder: var(--color-brg-black-400);
+
+  /* Backgrounds */
+  --color-background-page: var(--color-brg-black-20);
+
+  /* Usage Statuses (Informational mapping based on design tokens config) */
+  --color-status-success: var(--color-brg-green-600);
+  --color-status-error: var(--color-brg-red-800);
+  --color-status-warning: var(--color-brg-yellow-600);
+  --color-status-info: var(--color-brg-blue-700);
+
+  /* =========================================================
+     GRADIENTS
+     ========================================================= */
+  --background-image-brg-grd-sunset: linear-gradient(
+    180deg,
+    var(--color-brg-orange-600) 0%,
+    var(--color-brg-pink-600) 100%
+  );
+  --background-image-brg-grd-glow: linear-gradient(
+    90deg,
+    var(--color-brg-orange-600) 0%,
+    var(--color-brg-pink-600) 50%,
+    var(--color-brg-purple-700) 100%
+  );
+  --background-image-brg-grd-ember: linear-gradient(
+    180deg,
+    var(--color-brg-orange-600) 0%,
+    var(--color-brg-pink-600) 50%,
+    var(--color-brg-purple-700) 100%
+  );
+  --background-image-brg-grd-bloom: linear-gradient(
+    180deg,
+    var(--color-brg-pink-600) 0%,
+    var(--color-brg-purple-700) 100%
+  );
+
+  /* =========================================================
+     TYPOGRAPHY
+     ========================================================= */
+
+  /* Font Family - Set Inter as default sans */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Headings Sizing & Line Height */
+  --text-heading-xxl: 4rem; /* 64px */
+  --text-heading-xxl--line-height: 4.75rem; /* 76px */
+
+  --text-heading-xl: 3.5rem; /* 56px */
+  --text-heading-xl--line-height: 4.25rem; /* 68px */
+
+  --text-heading-lg: 2.5rem; /* 40px */
+  --text-heading-lg--line-height: 3rem; /* 48px */
+
+  --text-heading-md: 2.25rem; /* 36px */
+  --text-heading-md--line-height: 2.75rem; /* 44px */
+
+  --text-heading-sm: 2rem; /* 32px */
+  --text-heading-sm--line-height: 2.5rem; /* 40px */
+
+  --text-heading-xs: 1.5rem; /* 24px */
+  --text-heading-xs--line-height: 2rem; /* 32px */
+
+  /* Body Sizing & Line Height */
+  --text-body-xl: 1.25rem; /* 20px */
+  --text-body-xl--line-height: 1.875rem; /* 30px */
+
+  --text-body-lg: 1.125rem; /* 18px */
+  --text-body-lg--line-height: 1.75rem; /* 28px */
+
+  --text-body-md: 1rem; /* 16px */
+  --text-body-md--line-height: 1.5rem; /* 24px */
+
+  --text-body-sm: 0.875rem; /* 14px */
+  --text-body-sm--line-height: 1.25rem; /* 20px */
+
+  --text-body-xs: 0.75rem; /* 12px */
+  --text-body-xs--line-height: 1.125rem; /* 18px */
+}
+
+/* =========================================================
+   CUSTOM FONT FACES
+   ========================================================= */
+
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/fonts/Inter-Regular.ttf") format("truetype");
+  font-weight: 400; /* Regular */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/fonts/Inter-Medium.ttf") format("truetype");
+  font-weight: 500; /* Medium */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/fonts/Inter-SemiBold.ttf") format("truetype");
+  font-weight: 600; /* SemiBold */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/fonts/Inter-Bold.ttf") format("truetype");
+  font-weight: 700; /* Bold */
+  font-style: normal;
+}
