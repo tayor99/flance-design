@@ -1,7 +1,9 @@
 import React, { lazy, Suspense } from "react";
 
+// Use Vite's `?react` import query properly
 const icons = import.meta.glob("../assets/icons/solid/*.svg", {
   query: "?react",
+  import: "default",
 });
 
 // Cache for lazy-loaded components to prevent re-renders
@@ -17,7 +19,7 @@ export interface IconProps extends React.SVGProps<SVGSVGElement> {
 export const Icon = ({ name, className = "", ...props }: IconProps) => {
   const iconPath = `../assets/icons/solid/${name}.svg`;
   const importFn = icons[iconPath] as
-    | (() => Promise<{ default: React.FC<React.SVGProps<SVGSVGElement>> }>)
+    | (() => Promise<React.FC<React.SVGProps<SVGSVGElement>>>)
     | undefined;
 
   if (!importFn) {
@@ -30,7 +32,10 @@ export const Icon = ({ name, className = "", ...props }: IconProps) => {
   }
 
   if (!iconCache[name]) {
-    iconCache[name] = lazy(importFn);
+    iconCache[name] = lazy(async () => {
+      const cmp = await importFn();
+      return { default: cmp };
+    });
   }
 
   const SvgIcon = iconCache[name];

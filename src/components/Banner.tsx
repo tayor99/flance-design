@@ -40,7 +40,7 @@ export const Banner = ({
             <div className="flex gap-2 items-center w-full shrink-0">
               <div className="text-brg-blue-700 shrink-0 flex items-center justify-center">
                 {/* SVG Lightbulb approximation since we don't have the exact asset locally in solid format right now - using standard faLightbulb */}
-                <Icon name="faLightbulb" className="w-[16px] h-[16px]" />
+                <Icon name="lightbulb" className="w-[16px] h-[16px]" />
               </div>
               <p className="flex-1 font-medium leading-normal text-brg-black-800 text-sm">
                 {heading}
@@ -53,7 +53,7 @@ export const Banner = ({
         ) : (
           <>
             <div className="text-brg-blue-700 shrink-0 flex items-center justify-center translate-y-0.5">
-              <Icon name="faLightbulb" className="w-[16px] h-[16px]" />
+              <Icon name="lightbulb" className="w-[16px] h-[16px]" />
             </div>
             <p className="flex-1 font-normal leading-normal text-brg-black-800 text-sm">
               {text}
@@ -80,7 +80,7 @@ export const Banner = ({
           aria-label="Close"
         >
           {/* Fallback using text 'x' if faXmark is missing, but typically standard faXmark exists in solid */}
-          <Icon name="faXmark" className="w-[12px] h-[12px]" />
+          <Icon name="times" className="w-[12px] h-[12px]" />
         </button>
       )}
     </div>

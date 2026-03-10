@@ -55,7 +55,7 @@ export const Alert = ({
                 >
                   <Icon
                     name={
-                      isError ? "faCircleExclamation" : "faTriangleExclamation"
+                      isError ? "exclamation-circle" : "exclamation-triangle"
                     }
                     className="w-[16px] h-[16px]"
                   />
@@ -76,9 +76,7 @@ export const Alert = ({
                 }`}
               >
                 <Icon
-                  name={
-                    isError ? "faCircleExclamation" : "faTriangleExclamation"
-                  }
+                  name={isError ? "exclamation-circle" : "exclamation-triangle"}
                   className="w-[16px] h-[16px]"
                 />
               </div>

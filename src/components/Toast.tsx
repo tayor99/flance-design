@@ -35,7 +35,7 @@ export const Toast = ({
           }`}
         >
           <Icon
-            name={isSuccess ? "faCircleCheck" : "faCircleExclamation"}
+            name={isSuccess ? "check-circle" : "exclamation-circle"}
             className="w-6 h-6"
           />
         </div>
@@ -65,7 +65,7 @@ export const Toast = ({
           }`}
           aria-label="Close"
         >
-          <Icon name="faXmark" className="w-[8px] h-[8px] text-brg-black-800" />
+          <Icon name="times" className="w-[8px] h-[8px] text-brg-black-800" />
         </button>
       )}
     </div>

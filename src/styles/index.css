@@ -207,28 +207,28 @@
 
 @font-face {
   font-family: "Inter";
-  src: url("./assets/fonts/Inter-Regular.ttf") format("truetype");
+  src: url("../assets/fonts/Inter-Regular.woff2") format("woff2");
   font-weight: 400; /* Regular */
   font-style: normal;
 }
 
 @font-face {
   font-family: "Inter";
-  src: url("./assets/fonts/Inter-Medium.ttf") format("truetype");
+  src: url("../assets/fonts/Inter-Medium.woff2") format("woff2");
   font-weight: 500; /* Medium */
   font-style: normal;
 }
 
 @font-face {
   font-family: "Inter";
-  src: url("./assets/fonts/Inter-SemiBold.ttf") format("truetype");
+  src: url("../assets/fonts/Inter-SemiBold.woff2") format("woff2");
   font-weight: 600; /* SemiBold */
   font-style: normal;
 }
 
 @font-face {
   font-family: "Inter";
-  src: url("./assets/fonts/Inter-Bold.ttf") format("truetype");
+  src: url("../assets/fonts/Inter-Bold.woff2") format("woff2");
   font-weight: 700; /* Bold */
   font-style: normal;
 }

@@ -103,7 +103,7 @@ export const Chip = ({
           className="shrink-0 w-3.5 h-3.5 flex items-center justify-center text-current opacity-70 hover:opacity-100 transition-opacity ml-1"
           aria-label={`Remove ${label}`}
         >
-          <Icon name="faXmark" className="w-[10px] h-[10px]" />
+          <Icon name="times" className="w-[10px] h-[10px]" />
         </button>
       )}
     </div>
