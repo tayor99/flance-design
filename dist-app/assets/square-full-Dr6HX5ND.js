@@ -1,0 +1,1 @@
+import{r as e}from"./index-CFG-YL0r.js";const a=t=>e.createElement("svg",{xmlns:"http://www.w3.org/2000/svg",viewBox:"0 0 512 512",...t},e.createElement("path",{d:"M512 512H0V0h512v512z"}));export{a as default};
